@@ -2,8 +2,7 @@
 
 Creator of Codebuddy an open-source multi-agent AI coding assistant that automates complex developers workflows.
 
-I developed Codebuddy as an avenue to learn and understand the integration of Artificial Intelligence into my daily workflow as a Software Engineer.
-
+I developed Codebuddy as a way of learning how to build Agentic AI applications. 
 
 
 ### Let's Connect
