@@ -1,6 +1,6 @@
 # Hi, I'm Oyinlola Olasunkanmi Raymond
 
-Creator of CodeBuddy — an open-source multi-agent AI coding assistant. Building & learning agentic AI. 
+Engineering scalable agentic AI infrastructure to solve complex business challenges.
 
 
 ### Let's Connect
